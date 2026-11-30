@@ -1,0 +1,92 @@
+14:47:50 | INFO | Device: cuda (NVIDIA GeForce RTX 3050 Laptop GPU) | mixed precision: True
+14:48:01 | INFO | Train samples: 37056 | validation samples: 6540 | classes: 38 | batch size: 32 | workers: 4
+14:48:01 | INFO | === Stage 'train' | epochs 15 | lr 0.001 | params 2,363,654 (trainable 2,363,654) ===
+14:48:51 | INFO | [train] epoch 1/15 | batch 300/1158 | loss 2.2211 | acc 0.3958 | 189 img/s
+14:49:27 | INFO | [train] epoch 1/15 | batch 600/1158 | loss 1.8348 | acc 0.4823 | 223 img/s
+14:50:11 | INFO | [train] epoch 1/15 | batch 900/1158 | loss 1.5904 | acc 0.5444 | 222 img/s
+14:50:41 | INFO | [train] epoch 1/15 | batch 1158/1158 | loss 1.4347 | acc 0.5843 | 231 img/s
+14:51:11 | INFO | [train] epoch 1/15 | train loss 1.4347 acc 0.5843 | val loss 0.7116 acc 0.7748 | lr 0.001 | 3.2 min | NEW BEST
+14:51:53 | INFO | [train] epoch 2/15 | batch 300/1158 | loss 0.7496 | acc 0.7647 | 228 img/s
+14:52:28 | INFO | [train] epoch 2/15 | batch 600/1158 | loss 0.6990 | acc 0.7791 | 249 img/s
+14:53:03 | INFO | [train] epoch 2/15 | batch 900/1158 | loss 0.6453 | acc 0.7965 | 257 img/s
+14:53:33 | INFO | [train] epoch 2/15 | batch 1158/1158 | loss 0.6039 | acc 0.8089 | 260 img/s
+14:53:41 | INFO | [train] epoch 2/15 | train loss 0.6039 acc 0.8089 | val loss 0.4548 acc 0.8544 | lr 0.001 | 2.5 min | NEW BEST
+14:54:16 | INFO | [train] epoch 3/15 | batch 300/1158 | loss 0.4442 | acc 0.8607 | 271 img/s
+14:54:51 | INFO | [train] epoch 3/15 | batch 600/1158 | loss 0.4186 | acc 0.8688 | 273 img/s
+14:55:27 | INFO | [train] epoch 3/15 | batch 900/1158 | loss 0.4004 | acc 0.8738 | 273 img/s
+14:55:57 | INFO | [train] epoch 3/15 | batch 1158/1158 | loss 0.3864 | acc 0.8776 | 273 img/s
+14:56:04 | INFO | [train] epoch 3/15 | train loss 0.3864 acc 0.8776 | val loss 0.2686 acc 0.9153 | lr 0.001 | 2.4 min | NEW BEST
+14:56:40 | INFO | [train] epoch 4/15 | batch 300/1158 | loss 0.2936 | acc 0.9014 | 272 img/s
+14:57:15 | INFO | [train] epoch 4/15 | batch 600/1158 | loss 0.2926 | acc 0.9033 | 273 img/s
+14:57:50 | INFO | [train] epoch 4/15 | batch 900/1158 | loss 0.2836 | acc 0.9062 | 272 img/s
+14:58:21 | INFO | [train] epoch 4/15 | batch 1158/1158 | loss 0.2815 | acc 0.9068 | 272 img/s
+14:58:29 | INFO | [train] epoch 4/15 | train loss 0.2815 acc 0.9068 | val loss 0.2264 acc 0.9240 | lr 0.001 | 2.4 min | NEW BEST
+14:59:04 | INFO | [train] epoch 5/15 | batch 300/1158 | loss 0.2315 | acc 0.9264 | 271 img/s
+14:59:39 | INFO | [train] epoch 5/15 | batch 600/1158 | loss 0.2405 | acc 0.9237 | 272 img/s
+15:00:15 | INFO | [train] epoch 5/15 | batch 900/1158 | loss 0.2356 | acc 0.9245 | 272 img/s
+15:00:45 | INFO | [train] epoch 5/15 | batch 1158/1158 | loss 0.2316 | acc 0.9254 | 272 img/s
+15:00:54 | INFO | [train] epoch 5/15 | train loss 0.2316 acc 0.9254 | val loss 0.2704 acc 0.9119 | lr 0.001 | 2.4 min | no improvement (1/4)
+15:01:29 | INFO | [train] epoch 6/15 | batch 300/1158 | loss 0.1830 | acc 0.9405 | 271 img/s
+15:02:04 | INFO | [train] epoch 6/15 | batch 600/1158 | loss 0.1921 | acc 0.9389 | 271 img/s
+15:02:40 | INFO | [train] epoch 6/15 | batch 900/1158 | loss 0.1921 | acc 0.9391 | 271 img/s
+15:03:10 | INFO | [train] epoch 6/15 | batch 1158/1158 | loss 0.1899 | acc 0.9390 | 271 img/s
+15:03:18 | INFO | [train] epoch 6/15 | train loss 0.1899 acc 0.9390 | val loss 0.1226 acc 0.9575 | lr 0.001 | 2.4 min | NEW BEST
+15:03:54 | INFO | [train] epoch 7/15 | batch 300/1158 | loss 0.1542 | acc 0.9487 | 265 img/s
+15:04:30 | INFO | [train] epoch 7/15 | batch 600/1158 | loss 0.1597 | acc 0.9464 | 265 img/s
+15:05:06 | INFO | [train] epoch 7/15 | batch 900/1158 | loss 0.1603 | acc 0.9465 | 268 img/s
+15:05:36 | INFO | [train] epoch 7/15 | batch 1158/1158 | loss 0.1621 | acc 0.9461 | 269 img/s
+15:05:44 | INFO | [train] epoch 7/15 | train loss 0.1621 acc 0.9461 | val loss 0.1584 acc 0.9482 | lr 0.001 | 2.4 min | no improvement (1/4)
+15:06:19 | INFO | [train] epoch 8/15 | batch 300/1158 | loss 0.1558 | acc 0.9487 | 270 img/s
+15:06:55 | INFO | [train] epoch 8/15 | batch 600/1158 | loss 0.1639 | acc 0.9455 | 270 img/s
+15:07:30 | INFO | [train] epoch 8/15 | batch 900/1158 | loss 0.1576 | acc 0.9470 | 270 img/s
+15:08:01 | INFO | [train] epoch 8/15 | batch 1158/1158 | loss 0.1551 | acc 0.9481 | 271 img/s
+15:08:10 | INFO | [train] epoch 8/15 | train loss 0.1551 acc 0.9481 | val loss 0.1594 acc 0.9469 | lr 0.001 | 2.4 min | no improvement (2/4)
+15:08:46 | INFO | [train] epoch 9/15 | batch 300/1158 | loss 0.0868 | acc 0.9716 | 270 img/s
+15:09:21 | INFO | [train] epoch 9/15 | batch 600/1158 | loss 0.0876 | acc 0.9715 | 271 img/s
+15:09:56 | INFO | [train] epoch 9/15 | batch 900/1158 | loss 0.0886 | acc 0.9707 | 272 img/s
+15:10:27 | INFO | [train] epoch 9/15 | batch 1158/1158 | loss 0.0843 | acc 0.9724 | 272 img/s
+15:10:35 | INFO | [train] epoch 9/15 | train loss 0.0843 acc 0.9724 | val loss 0.0606 acc 0.9792 | lr 0.0005 | 2.4 min | NEW BEST
+15:11:11 | INFO | [train] epoch 10/15 | batch 300/1158 | loss 0.0754 | acc 0.9748 | 270 img/s
+15:11:46 | INFO | [train] epoch 10/15 | batch 600/1158 | loss 0.0766 | acc 0.9747 | 269 img/s
+15:12:22 | INFO | [train] epoch 10/15 | batch 900/1158 | loss 0.0806 | acc 0.9734 | 269 img/s
+15:12:53 | INFO | [train] epoch 10/15 | batch 1158/1158 | loss 0.0803 | acc 0.9736 | 269 img/s
+15:13:01 | INFO | [train] epoch 10/15 | train loss 0.0803 acc 0.9736 | val loss 0.0685 acc 0.9754 | lr 0.0005 | 2.4 min | no improvement (1/4)
+15:13:37 | INFO | [train] epoch 11/15 | batch 300/1158 | loss 0.0747 | acc 0.9735 | 268 img/s
+15:14:12 | INFO | [train] epoch 11/15 | batch 600/1158 | loss 0.0735 | acc 0.9741 | 270 img/s
+15:14:47 | INFO | [train] epoch 11/15 | batch 900/1158 | loss 0.0734 | acc 0.9747 | 270 img/s
+15:15:18 | INFO | [train] epoch 11/15 | batch 1158/1158 | loss 0.0746 | acc 0.9746 | 270 img/s
+15:15:26 | INFO | [train] epoch 11/15 | train loss 0.0746 acc 0.9746 | val loss 0.0478 acc 0.9838 | lr 0.0005 | 2.4 min | NEW BEST
+15:16:02 | INFO | [train] epoch 12/15 | batch 300/1158 | loss 0.0734 | acc 0.9769 | 269 img/s
+15:16:37 | INFO | [train] epoch 12/15 | batch 600/1158 | loss 0.0726 | acc 0.9765 | 269 img/s
+15:17:13 | INFO | [train] epoch 12/15 | batch 900/1158 | loss 0.0706 | acc 0.9771 | 270 img/s
+15:17:43 | INFO | [train] epoch 12/15 | batch 1158/1158 | loss 0.0692 | acc 0.9773 | 271 img/s
+15:17:51 | INFO | [train] epoch 12/15 | train loss 0.0692 acc 0.9773 | val loss 0.0454 acc 0.9844 | lr 0.0005 | 2.4 min | NEW BEST
+15:18:27 | INFO | [train] epoch 13/15 | batch 300/1158 | loss 0.0701 | acc 0.9765 | 272 img/s
+15:19:02 | INFO | [train] epoch 13/15 | batch 600/1158 | loss 0.0715 | acc 0.9760 | 272 img/s
+15:19:37 | INFO | [train] epoch 13/15 | batch 900/1158 | loss 0.0688 | acc 0.9769 | 273 img/s
+15:20:07 | INFO | [train] epoch 13/15 | batch 1158/1158 | loss 0.0673 | acc 0.9772 | 273 img/s
+15:20:15 | INFO | [train] epoch 13/15 | train loss 0.0673 acc 0.9772 | val loss 0.0738 acc 0.9734 | lr 0.0005 | 2.4 min | no improvement (1/4)
+15:20:50 | INFO | [train] epoch 14/15 | batch 300/1158 | loss 0.0522 | acc 0.9831 | 272 img/s
+15:21:25 | INFO | [train] epoch 14/15 | batch 600/1158 | loss 0.0605 | acc 0.9794 | 273 img/s
+15:22:01 | INFO | [train] epoch 14/15 | batch 900/1158 | loss 0.0589 | acc 0.9803 | 272 img/s
+15:22:31 | INFO | [train] epoch 14/15 | batch 1158/1158 | loss 0.0586 | acc 0.9799 | 272 img/s
+15:22:39 | INFO | [train] epoch 14/15 | train loss 0.0586 acc 0.9799 | val loss 0.1315 acc 0.9547 | lr 0.0005 | 2.4 min | no improvement (2/4)
+15:23:14 | INFO | [train] epoch 15/15 | batch 300/1158 | loss 0.0458 | acc 0.9836 | 271 img/s
+15:23:49 | INFO | [train] epoch 15/15 | batch 600/1158 | loss 0.0421 | acc 0.9860 | 272 img/s
+15:24:24 | INFO | [train] epoch 15/15 | batch 900/1158 | loss 0.0417 | acc 0.9864 | 273 img/s
+15:24:55 | INFO | [train] epoch 15/15 | batch 1158/1158 | loss 0.0408 | acc 0.9868 | 272 img/s
+15:25:03 | INFO | [train] epoch 15/15 | train loss 0.0408 acc 0.9868 | val loss 0.0275 acc 0.9901 | lr 0.00025 | 2.4 min | NEW BEST
+15:25:03 | INFO | Training finished. Best val acc 0.9901 at epoch 15 -> C:\Users\BALAJI\OneDrive\Desktop\Plant-Disease-Detection\checkpoints\custom_cnn\best.pt
+19:04:04 | ERROR | C:\Users\BALAJI\OneDrive\Desktop\Plant-Disease-Detection\checkpoints\custom_cnn\last.pt already exists. Use --resume to continue it, --overwrite to start fresh, or a different --output-dir.
+19:05:11 | INFO | Device: cuda (NVIDIA GeForce RTX 3050 Laptop GPU) | mixed precision: True
+19:05:28 | INFO | Train samples: 37056 | validation samples: 6540 | classes: 38 | batch size: 32 | workers: 4
+19:05:28 | INFO | Resumed from last.pt: 15 epochs done, best val acc 0.9901 (epoch 15)
+19:05:28 | INFO | All configured stages already completed; nothing to do.
+19:07:32 | INFO | Device: cuda (NVIDIA GeForce RTX 3050 Laptop GPU) | mixed precision: True
+19:07:45 | INFO | Train samples: 37056 | validation samples: 6540 | classes: 38 | batch size: 8 | workers: 4
+19:07:46 | INFO | Resumed from last.pt: 15 epochs done, best val acc 0.9901 (epoch 15)
+19:07:46 | INFO | All configured stages already completed; nothing to do.
+23:05:35 | INFO | Device: cuda (NVIDIA GeForce RTX 3050 Laptop GPU) | mixed precision: True
+23:05:46 | INFO | Train samples: 37056 | validation samples: 6540 | classes: 38 | batch size: 8 | workers: 4
+23:05:47 | INFO | Resumed from last.pt: 15 epochs done, best val acc 0.9901 (epoch 15)
+23:05:47 | INFO | All configured stages already completed; nothing to do.

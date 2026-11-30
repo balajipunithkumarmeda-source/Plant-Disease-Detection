@@ -1,0 +1,28 @@
+{
+  "model": "custom_cnn",
+  "epochs": 15,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "fine_tune_epochs": 0,
+  "fine_tune_lr": 0.0001,
+  "patience": 4,
+  "num_workers": 4,
+  "seed": 42,
+  "output_dir": "C:\\Users\\BALAJI\\OneDrive\\Desktop\\Plant-Disease-Detection\\checkpoints\\custom_cnn",
+  "resume": false,
+  "overwrite": false,
+  "no_amp": false,
+  "max_train_batches": null,
+  "max_val_batches": null,
+  "log_every": 300,
+  "stages": [
+    {
+      "name": "train",
+      "epochs": 15,
+      "lr": 0.001,
+      "backbone_trainable": null
+    }
+  ],
+  "device": "cuda"
+}

@@ -14,14 +14,6 @@ data/processed/official_benchmark/train/
 data/processed/official_benchmark/test/
 *.zip
 
-# ---------- Checkpoints: keep only the deployed model ----------
-checkpoints/*
-!checkpoints/efficientnet_b0/
-checkpoints/efficientnet_b0/*
-!checkpoints/efficientnet_b0/best.pt
-!checkpoints/efficientnet_b0/config.json
-!checkpoints/efficientnet_b0/history.json
-
 # ---------- Logs and temporary files ----------
 *.log
 *.out
@@ -34,3 +26,15 @@ Thumbs.db
 .vscode/
 .idea/
 .streamlit/secrets.toml
+
+# ---------- Checkpoints: best models + training logs, no resume state ----------
+# (placed last so these exceptions override the *.log / *.out rules above)
+checkpoints/*
+!checkpoints/efficientnet_b0/
+!checkpoints/custom_cnn/
+checkpoints/*/*
+!checkpoints/*/best.pt
+!checkpoints/*/config.json
+!checkpoints/*/history.json
+!checkpoints/*/train.log
+!checkpoints/full_run_*.out

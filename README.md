@@ -140,6 +140,8 @@ src/
   predict.py               single-image inference
   test_*.py, validate_*.py checks for each stage
 checkpoints/efficientnet_b0/best.pt   deployed model (16.5 MB)
+checkpoints/custom_cnn/best.pt        custom CNN baseline (9.5 MB, not used by the app)
+checkpoints/*/history.json, train.log per-epoch metrics and training logs
 data/processed/official_benchmark/    manifests and class_to_idx.json
 reports/                   EDA, preprocessing previews, evaluation reports
 ```
