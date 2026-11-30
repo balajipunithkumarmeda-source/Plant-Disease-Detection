@@ -1,0 +1,19 @@
+# Plant Disease Detection - Python 3.11
+#
+# PyTorch with CUDA (NVIDIA GPU): install torch/torchvision FIRST from the
+# official index, then the rest of this file:
+#   pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu130
+#   pip install -r requirements.txt
+# CPU-only machines can simply run: pip install -r requirements.txt
+
+torch==2.14.1
+torchvision==0.29.1
+pillow==13.0.0
+numpy==2.4.6
+
+# Web application
+streamlit==1.67.0
+
+# Training, evaluation and reporting scripts
+scikit-learn==1.9.1
+matplotlib==3.11.2

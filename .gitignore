@@ -1,0 +1,36 @@
+# ---------- Python / environments ----------
+venv/
+venv_old/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---------- Dataset (download separately; see README) ----------
+PlantVillage-Dataset/
+data/raw/
+data/download_cache/
+data/processed/official_benchmark/train/
+data/processed/official_benchmark/test/
+*.zip
+
+# ---------- Checkpoints: keep only the deployed model ----------
+checkpoints/*
+!checkpoints/efficientnet_b0/
+checkpoints/efficientnet_b0/*
+!checkpoints/efficientnet_b0/best.pt
+!checkpoints/efficientnet_b0/config.json
+!checkpoints/efficientnet_b0/history.json
+
+# ---------- Logs and temporary files ----------
+*.log
+*.out
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# ---------- Editor / local settings ----------
+.vscode/
+.idea/
+.streamlit/secrets.toml

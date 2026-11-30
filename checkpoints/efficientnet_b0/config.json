@@ -1,0 +1,34 @@
+{
+  "model": "efficientnet_b0",
+  "epochs": 3,
+  "batch_size": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "fine_tune_epochs": 3,
+  "fine_tune_lr": 0.0001,
+  "patience": 4,
+  "num_workers": 4,
+  "seed": 42,
+  "output_dir": "C:\\Users\\BALAJI\\OneDrive\\Desktop\\Plant-Disease-Detection\\checkpoints\\efficientnet_b0",
+  "resume": false,
+  "overwrite": false,
+  "no_amp": false,
+  "max_train_batches": null,
+  "max_val_batches": null,
+  "log_every": 600,
+  "stages": [
+    {
+      "name": "frozen_backbone",
+      "epochs": 3,
+      "lr": 0.001,
+      "backbone_trainable": false
+    },
+    {
+      "name": "fine_tune",
+      "epochs": 3,
+      "lr": 0.0001,
+      "backbone_trainable": true
+    }
+  ],
+  "device": "cuda"
+}

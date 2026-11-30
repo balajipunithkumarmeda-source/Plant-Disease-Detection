@@ -1,0 +1,10 @@
+# Streamlit settings for the Plant Disease Detection app.
+[server]
+maxUploadSize = 10          # MB; leaf photos are small
+headless = true             # do not prompt for an email on first launch
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2e7d32"    # leaf green for buttons and progress bars

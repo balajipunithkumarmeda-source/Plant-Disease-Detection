@@ -1,0 +1,20 @@
+{
+  "model": "efficientnet_b0",
+  "checkpoint": "checkpoints\\efficientnet_b0\\best.pt",
+  "best_epoch": 6,
+  "epochs_trained": 6,
+  "split": "validation",
+  "samples": 6540,
+  "accuracy": 0.9940366972477064,
+  "precision_macro": 0.9897047986439738,
+  "recall_macro": 0.9921919134542767,
+  "f1_macro": 0.9908640175074255,
+  "precision_weighted": 0.9941676312215582,
+  "recall_weighted": 0.9940366972477064,
+  "f1_weighted": 0.9940532236596114,
+  "val_loss": 0.01961463268903947,
+  "errors": 39,
+  "parameters": 4056226,
+  "inference_images_per_s": 113.9,
+  "device": "cuda"
+}

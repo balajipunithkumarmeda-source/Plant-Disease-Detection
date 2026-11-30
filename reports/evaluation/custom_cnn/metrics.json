@@ -1,0 +1,20 @@
+{
+  "model": "custom_cnn",
+  "checkpoint": "checkpoints\\custom_cnn\\best.pt",
+  "best_epoch": 15,
+  "epochs_trained": 15,
+  "split": "validation",
+  "samples": 6540,
+  "accuracy": 0.9900611620795107,
+  "precision_macro": 0.9861796434272464,
+  "recall_macro": 0.9871596744292154,
+  "f1_macro": 0.9864507127454503,
+  "precision_weighted": 0.9903775492193528,
+  "recall_weighted": 0.9900611620795107,
+  "f1_weighted": 0.9900748267692003,
+  "val_loss": 0.027470205909364633,
+  "errors": 65,
+  "parameters": 2363654,
+  "inference_images_per_s": 112.1,
+  "device": "cuda"
+}
